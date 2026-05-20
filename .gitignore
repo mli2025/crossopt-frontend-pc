@@ -1,0 +1,32 @@
+node_modules/
+.pnpm-store/
+dist/
+.output/
+.vite/
+.turbo/
+.next/
+.nuxt/
+
+# Logs
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Type generated
+*.d.ts.map
+
+# Test
+coverage/

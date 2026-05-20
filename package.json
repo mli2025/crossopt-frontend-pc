@@ -1,0 +1,24 @@
+{
+  "name": "crossopt-frontend-pc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CrossOpt PC frontend (trade + admin) monorepo. Locked stack per docs/04.",
+  "packageManager": "pnpm@8.15.5",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev:trade": "pnpm -F trade dev",
+    "dev:admin": "pnpm -F admin dev",
+    "build:trade": "pnpm -F trade build",
+    "build:admin": "pnpm -F admin build",
+    "lint": "pnpm -r --parallel lint",
+    "typecheck": "pnpm -r --parallel typecheck"
+  },
+  "devDependencies": {
+    "typescript": "5.3.3",
+    "eslint": "8.57.0",
+    "prettier": "3.2.5"
+  }
+}

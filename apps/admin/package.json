@@ -1,0 +1,31 @@
+{
+  "name": "@crossopt/admin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CrossOpt admin (基于 RuoYi-Vue3 3.8 骨架二次定制，见 ADR-004).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .ts,.vue",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "vue": "3.4.21",
+    "vue-router": "4.3.0",
+    "pinia": "2.1.7",
+    "element-plus": "2.6.3",
+    "@element-plus/icons-vue": "2.3.1",
+    "axios": "1.6.8",
+    "dayjs": "1.11.10",
+    "echarts": "5.5.0",
+    "vue-echarts": "6.7.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.0.4",
+    "vite": "5.2.8",
+    "vue-tsc": "2.0.10",
+    "typescript": "5.3.3"
+  }
+}
